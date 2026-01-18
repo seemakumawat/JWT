@@ -6,7 +6,7 @@ import models, crud, schemas
 from jose import JWTError, jwt
 from passlib.context import CryptContext
 from datetime import datetime, timedelta
-
+import hashlib
 app = FastAPI()
 
 # --- Configuration ---
